@@ -1,0 +1,2 @@
+Prueba de activación de workflow n8n
+Fecha: 2025-04-05
